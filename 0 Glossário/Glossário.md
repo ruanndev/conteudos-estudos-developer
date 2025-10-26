@@ -3,7 +3,7 @@
 #tech #knowledge-base #desenvolvimento #infraestrutura
 ## 1. Redes e Infraestrutura
 
-#redes #infraestrutura
+#redes #infraestrutura 
 ### Conceitos Fundamentais
 - [ ]  [[Internet]] 
 - [ ]  [[TCP/IP]]
@@ -11,6 +11,7 @@
 - [ ]  [[VPN]]
 - [ ]  [[Firewalls]]
 - [ ]  [[Virtualização]]
+- [ ] [[1. REDES E INFRAESTRUTURA/Proxy.md|Proxy]]
 ### Arquitetura de Serviços
 - [ ]  [[Load Balance]]
 - [ ]  [[Service Mesh]]
