@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "8. DevOps e Gerenciamento de Infraestrutura/CLOUD COMPUTING/AWS (AMAZON WEB SERVICE)/AWS lambda/Ciclo de Vida de Lambda Serverless Terminologia Técnica.md",
+                "file": "1. REDES E INFRAESTRUTURA/Proxy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ciclo de Vida de Lambda Serverless Terminologia Técnica"
+              "title": "Proxy"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": " ",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "8. DevOps e Gerenciamento de Infraestrutura/CLOUD COMPUTING/AWS (AMAZON WEB SERVICE)/AWS lambda/Ciclo de Vida de Lambda Serverless Terminologia Técnica.md",
+                "file": "10. Arquitetura de Software e Design de Software/DESIGN PATTERNS/DESIGN PATTERNS GOT/1.1.1. CREATIONAL PATTERNS/BUILDER PATTERNS.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Links inversos para Ciclo de Vida de Lambda Serverless Terminologia Técnica"
+              "title": "Links inversos para BUILDER PATTERNS"
             }
           },
           {
@@ -166,52 +166,52 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "836a138bfcff68e1",
+  "active": "eb42f7836ede1533",
   "lastOpenFiles": [
-    "8. DevOps e Gerenciamento de Infraestrutura/CLOUD COMPUTING/AWS (AMAZON WEB SERVICE)/Amazon Simple Notification Service (SNS).md",
+    "10. Arquitetura de Software e Design de Software/DESIGN PATTERNS/DESIGN PATTERNS EXTENSIONS/1.2.2. CRITERIA API JAVA.md",
+    "10. Arquitetura de Software e Design de Software/DESIGN PATTERNS/img",
+    "10. Arquitetura de Software e Design de Software/img/img-1-singleton.png",
+    "10. Arquitetura de Software e Design de Software/DESIGN PATTERNS/DESIGN PATTERNS EXTENSIONS/Sem título",
+    "1. REDES E INFRAESTRUTURA/TCP IP/Rede vs. Sub-rede.md",
+    "1. REDES E INFRAESTRUTURA/TCP IP/1 TCP IP  Guia Completo.md",
+    "1. REDES E INFRAESTRUTURA/TCP IP/img/subnet-img-02.png",
+    "1. REDES E INFRAESTRUTURA/TCP IP/img/subnet-img-01.png",
+    "1. REDES E INFRAESTRUTURA/Proxy.md",
+    "1. REDES E INFRAESTRUTURA/TCP IP/Sub-redes (Subnets).md",
+    "1. REDES E INFRAESTRUTURA/TCP IP/2 Como Funciona o TCP IP.md",
+    "0 Glossário/Glossário.md",
+    "1. REDES E INFRAESTRUTURA.md",
+    "0 Glossário/Guia Completo Configurando Base de Conhecimento Tecnológica no Obsidian.md",
+    "1. REDES E INFRAESTRUTURA/Proxy.md.md",
+    "Readme.md",
+    "1. REDES E INFRAESTRUTURA/Internet.md",
+    "mTLS.md",
+    "Firewalls.md",
+    "VPN.md",
+    "Jump Box  Bastion Host.md",
+    "5. Desenvolvimento Back-End/JAVA/Estrutura de dados/Guia Completo Estruturas de Dados em Java.md",
     "8. DevOps e Gerenciamento de Infraestrutura/CLOUD COMPUTING/AWS (AMAZON WEB SERVICE)/AWS lambda/Ciclo de Vida de Lambda Serverless Terminologia Técnica.md",
+    "8. DevOps e Gerenciamento de Infraestrutura/CLOUD COMPUTING/AWS (AMAZON WEB SERVICE)/Amazon Simple Notification Service (SNS).md",
     "8. DevOps e Gerenciamento de Infraestrutura/CLOUD COMPUTING/AWS (AMAZON WEB SERVICE)/AWS GLUE.md",
     "8. DevOps e Gerenciamento de Infraestrutura/CLOUD COMPUTING/AWS (AMAZON WEB SERVICE)/AWS lambda",
-    "0 Glossário/Glossário.md",
     "Poc (Prova de conceito).md",
     "Ponteiros.md",
-    "Proxy.md",
     "Sem título.base",
     "Sem título 1.base",
     "4. Design e Experiência do Usuário/Fundamentos de UI UX para Interfaces Web Profissionais.md",
-    "Readme.md",
     "Sem título 9.base",
     "Sem título 12.base",
     "Sem título 16.base",
     "Sem título 15.base",
     "Sem título 13.base",
-    "Sem título 11.base",
-    "Sem título 10.base",
     "Pasted image 20250407125530.png",
-    "Pasted image 20250407125134.png",
     "8. DevOps e Gerenciamento de Infraestrutura/CLOUD COMPUTING/AWS (AMAZON WEB SERVICE)/AWS IAM - Guia Completo de Permissões.md",
     "5. Desenvolvimento Back-End/Spring/Spring boot/Comunicação Event-Driven em Spring Boot.md",
     "5. Desenvolvimento Back-End/Spring/Spring boot/Spring Events observer.md",
-    "5. Desenvolvimento Back-End/Spring/Spring boot/Guia Completo de Tratamento de Erros no Spring Boot - Passo a Passo.md",
-    "5. Desenvolvimento Back-End/Spring/Spring boot/Clico de vida de um Bean.md",
-    "5. Desenvolvimento Back-End/Aninha ou empilha múltiplos blocos try...catch.md",
-    "5. Desenvolvimento Back-End/Melhores Práticas para Tratamento de Erros Spring Boot vs ASP.NET Core.md",
-    "10. Arquitetura de Software e Design de Software/Padrões Arquiteturais/Clean architecture/Clean Architecture Camadas.md",
-    "10. Arquitetura de Software e Design de Software/Padrões Arquiteturais/Clean architecture/Camada de Domain/Boas Práticas para Spring Boot e .NET Core.md",
-    "10. Arquitetura de Software e Design de Software/Integração e Mensageria/Pub Sub Publish Subscribe  Conceito Complet.md",
-    "1 Practitioner.md",
-    "1. REDES E INFRAESTRUTURA/TCP IP/Classes  A B C.md",
-    "1. REDES E INFRAESTRUTURA/TCP IP/Sub-redes (Subnets).md",
-    "10. Arquitetura de Software e Design de Software/Integração e Mensageria/pub sub/Exemplo visual.md",
     "Sem título.canvas",
     "Pasted image 20250407125432.png",
-    "Jump Box  Bastion Host.md",
-    "8. DevOps e Gerenciamento de Infraestrutura/CLOUD COMPUTING/AWS (AMAZON WEB SERVICE)/Amazon Simple Queue Service (SQS).md",
-    "Erros Críticos em Programação.md",
     "10. Arquitetura de Software e Design de Software/img/clean-architecture.png",
     "13. Segurança da Informação/img/jwt-structure.png",
-    "1. REDES E INFRAESTRUTURA/TCP IP/img/subnet-img-01.png",
-    "1. REDES E INFRAESTRUTURA/TCP IP/img/subnet-img-02.png",
     "Pasted image 20250917010008.png",
     "Pasted image 20250917010002.png",
     "8. DevOps e Gerenciamento de Infraestrutura/CLOUD COMPUTING/AWS (AMAZON WEB SERVICE)/img/vpc-1.png",
